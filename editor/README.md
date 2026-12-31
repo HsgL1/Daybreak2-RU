@@ -2,6 +2,7 @@
 
 Python-скрипт [`daybreak2_ru_editor.py`](./daybreak2_ru_editor.py) для редактирования реплик, таблиц и интерфейса в **The Legend of Heroes: Trails through Daybreak II**.
 
+Примичание: работает нормально только с этим модом и только для Daybreak 2.
 > [Скачать `daybreak2_ru_editor.py`](https://raw.githubusercontent.com/HsgL1/Daybreak2-RU/main/editor/daybreak2_ru_editor.py) · [Вернуться к русификатору](../README.md)
 
 ---
